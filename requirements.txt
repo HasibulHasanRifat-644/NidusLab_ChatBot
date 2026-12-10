@@ -1,0 +1,12 @@
+# Tonight you only need pymupdf. Install the rest when you build search and the API.
+pymupdf
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+numpy
+sentence-transformers   # large download (pulls in PyTorch); start it early
+faiss-cpu
+pytest
+httpx
+# LLM client: add the one for your chosen provider (e.g. groq or google-genai)
