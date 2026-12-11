@@ -1,0 +1,779 @@
+[
+ {
+  "id": "T1",
+  "category": "text",
+  "question": "What is the difference between a parameter and a hyperparameter?",
+  "expected_answer": "A parameter is learned from the training data (e.g. weights, split points); a hyperparameter is set before training and chosen using validation data, never test data.",
+  "expected_pages": [
+   8
+  ],
+  "expected_label": "",
+  "must_contain": [],
+  "got": {
+   "answer": "A parameter is an internal setting of a model whose value is learned automatically from the training data (such as the weights of a linear model or the split points of a decision tree). A hyperparameter is a setting chosen by the practitioner before training begins that controls the learning process or the flexibility of the model (such as the number of neighbours consulted, the depth of a tree, or the strength of a penalty).",
+   "sources": [
+    {
+     "section": "1.6 Parameters and Hyperparameters",
+     "page": 8,
+     "type": "text",
+     "label": ""
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": null
+  }
+ },
+ {
+  "id": "T2",
+  "category": "text",
+  "question": "What is data leakage, and what is the book's classic example?",
+  "expected_answer": "Information unavailable at prediction time, or from the evaluation data, gets into training. Classic example: computing feature averages for scaling on the full dataset before splitting.",
+  "expected_pages": [
+   24
+  ],
+  "expected_label": "",
+  "must_contain": [],
+  "got": {
+   "answer": "Data leakage occurs when information that would not be available at prediction time, or information from the evaluation data, finds its way into training. The book's classic example is calculating feature averages for scaling on the full dataset before splitting it.",
+   "sources": [
+    {
+     "section": "5.1 Splitting the Data",
+     "page": 24,
+     "type": "text",
+     "label": ""
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": null
+  }
+ },
+ {
+  "id": "T3",
+  "category": "text",
+  "question": "What problem does Laplace smoothing prevent in Naive Bayes?",
+  "expected_answer": "A feature value never seen with a class getting probability exactly zero, which would veto that class.",
+  "expected_pages": [
+   31
+  ],
+  "expected_label": "",
+  "must_contain": [],
+  "got": {
+   "answer": "Laplace smoothing prevents a value never seen with a class in training from receiving a probability of exactly zero, which would otherwise veto that class outright.",
+   "sources": [
+    {
+     "section": "6.2 Naïve Bayes",
+     "page": 31,
+     "type": "text",
+     "label": ""
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": null
+  }
+ },
+ {
+  "id": "T4",
+  "category": "text",
+  "question": "Is dropout used when the network makes predictions?",
+  "expected_answer": "No. Dropout switches off units only during training; all units are used when making predictions.",
+  "expected_pages": [
+   41
+  ],
+  "expected_label": "",
+  "must_contain": [],
+  "got": {
+   "answer": "Yes, all units are used when making predictions.",
+   "sources": [
+    {
+     "section": "8.4 Training Networks Well",
+     "page": 41,
+     "type": "text",
+     "label": ""
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": null
+  }
+ },
+ {
+  "id": "T5",
+  "category": "text",
+  "question": "How does k-means++ help k-means?",
+  "expected_answer": "It spreads the starting centroids apart, greatly reducing the risk of a poor local optimum.",
+  "expected_pages": [
+   43
+  ],
+  "expected_label": "",
+  "must_contain": [],
+  "got": {
+   "answer": "k-means++ spreads the starting centroids apart and greatly reduces the risk of settling down at a local optimum.",
+   "sources": [
+    {
+     "section": "9.1 Clustering",
+     "page": 43,
+     "type": "text",
+     "label": ""
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": null
+  }
+ },
+ {
+  "id": "Tb1",
+  "category": "table",
+  "question": "Which algorithms are slow to scale to big data?",
+  "expected_answer": "k-nearest neighbours and kernel SVM.",
+  "expected_pages": [
+   47
+  ],
+  "expected_label": "Table A.1.1",
+  "must_contain": [],
+  "got": {
+   "answer": "k-nearest neighbours and kernel SVM are slow to scale to big data.",
+   "sources": [
+    {
+     "section": "A.1 Algorithm Selection Guide",
+     "page": 47,
+     "type": "table",
+     "label": "Table A.1.1"
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": null
+  }
+ },
+ {
+  "id": "Tb2",
+  "category": "table",
+  "question": "Which distance measure is used for binary codes and categorical data?",
+  "expected_answer": "Hamming distance.",
+  "expected_pages": [
+   30
+  ],
+  "expected_label": "Table 6.1.1",
+  "must_contain": [],
+  "got": {
+   "answer": "The Hamming distance is used for binary codes and categorical data.",
+   "sources": [
+    {
+     "section": "6.1 k-Nearest Neighbours",
+     "page": 30,
+     "type": "table",
+     "label": "Table 6.1.1"
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": null
+  }
+ },
+ {
+  "id": "Tb3",
+  "category": "table",
+  "question": "Which mainly reduces bias, bagging or boosting?",
+  "expected_answer": "Boosting (gradient boosting) mainly reduces bias; bagging (random forest) mainly reduces variance.",
+  "expected_pages": [
+   35
+  ],
+  "expected_label": "Table 7.2.1",
+  "must_contain": [],
+  "got": {
+   "answer": "Boosting mainly reduces bias.",
+   "sources": [
+    {
+     "section": "7.2 Ensemble Methods",
+     "page": 35,
+     "type": "table",
+     "label": "Table 7.2.1"
+    },
+    {
+     "section": "7.2 Ensemble Methods",
+     "page": 35,
+     "type": "text",
+     "label": ""
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": null
+  }
+ },
+ {
+  "id": "Tb4",
+  "category": "table",
+  "question": "What is the output range of tanh and where is it commonly used?",
+  "expected_answer": "-1 to 1, centred on zero; common in recurrent nets.",
+  "expected_pages": [
+   40
+  ],
+  "expected_label": "Table 8.2.1",
+  "must_contain": [],
+  "got": {
+   "answer": "The output range of tanh is -1 to 1, and it is commonly used in recurrent nets.",
+   "sources": [
+    {
+     "section": "8.2 Activation Functions",
+     "page": 40,
+     "type": "table",
+     "label": "Table 8.2.1"
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": null
+  }
+ },
+ {
+  "id": "Tb5",
+  "category": "table",
+  "question": "If training error is low but validation error is high, what is the problem and what can I do?",
+  "expected_answer": "Overfitting (high variance). Remedies include more data, regularisation, a simpler model, early stopping, augmentation.",
+  "expected_pages": [
+   28
+  ],
+  "expected_label": "Table 5.5.1",
+  "must_contain": [],
+  "got": {
+   "answer": "The problem is overfitting (high variance). Remedies include getting more data, regularisation, a simpler model, early stopping, and augmentation.",
+   "sources": [
+    {
+     "section": "5.5 Diagnosing Problems",
+     "page": 28,
+     "type": "table",
+     "label": "Table 5.5.1"
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": null
+  }
+ },
+ {
+  "id": "F1",
+  "category": "figure",
+  "question": "In the loan approval tree, an applicant has income above 40k and a debt ratio of 0.5. Are they approved?",
+  "expected_answer": "No, rejected: income above 40k leads to the debt-ratio question, and 0.5 is above 0.45.",
+  "expected_pages": [
+   33
+  ],
+  "expected_label": "Figure 7.1.1",
+  "must_contain": [
+   "reject"
+  ],
+  "got": {
+   "answer": "No, they are rejected.",
+   "sources": [
+    {
+     "section": "7.1 Decision Trees",
+     "page": 33,
+     "type": "figure",
+     "label": "Figure 7.1.1"
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": true
+  }
+ },
+ {
+  "id": "F2",
+  "category": "figure",
+  "question": "Using the loan decision tree, what happens to an applicant earning 30k who has a guarantor?",
+  "expected_answer": "Approved: income not above 40k leads to the guarantor question, and a guarantor means approve.",
+  "expected_pages": [
+   33
+  ],
+  "expected_label": "Figure 7.1.1",
+  "must_contain": [
+   "approve"
+  ],
+  "got": {
+   "answer": "Following the decision tree for an income of 30k (no to income above 40k) and having a guarantor (yes to Has guarantor?), the outcome is Approve.",
+   "sources": [
+    {
+     "section": "7.1 Decision Trees",
+     "page": 33,
+     "type": "figure",
+     "label": "Figure 7.1.1"
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": true
+  }
+ },
+ {
+  "id": "F3",
+  "category": "figure",
+  "question": "In the ROC curve figure, which classifier has the higher AUC?",
+  "expected_answer": "k-NN (k=15) with AUC 0.95, versus logistic regression with AUC 0.86.",
+  "expected_pages": [
+   27
+  ],
+  "expected_label": "Figure 5.3.1",
+  "must_contain": [
+   "0.95"
+  ],
+  "got": {
+   "answer": "In the ROC curve figure, the k-NN (k=15) classifier has the higher AUC with an AUC of 0.95 compared to 0.86 for logistic regression.",
+   "sources": [
+    {
+     "section": "5.3 Measuring Classification Performance",
+     "page": 27,
+     "type": "figure",
+     "label": "Figure 5.3.1"
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": true
+  }
+ },
+ {
+  "id": "F4",
+  "category": "figure",
+  "question": "What is the equation of the fitted line in the least-squares figure?",
+  "expected_answer": "y-hat = 1.91x + 3.43.",
+  "expected_pages": [
+   16
+  ],
+  "expected_label": "Figure 3.2.1",
+  "must_contain": [
+   "1.91",
+   "3.43"
+  ],
+  "got": {
+   "answer": "The equation of the fitted line in the least-squares figure is y-hat = 1.91x + 3.43.",
+   "sources": [
+    {
+     "section": "3.2 Fitting by Least Squares",
+     "page": 16,
+     "type": "figure",
+     "label": "Figure 3.2.1"
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": true
+  }
+ },
+ {
+  "id": "F5",
+  "category": "figure",
+  "question": "In the polynomial regression figure, which degree gives a good fit?",
+  "expected_answer": "Degree 3; degree 1 underfits and degree 12 overfits.",
+  "expected_pages": [
+   17
+  ],
+  "expected_label": "Figure 3.3.1",
+  "must_contain": [],
+  "got": {
+   "answer": "Degree 3 gives a good fit.",
+   "sources": [
+    {
+     "section": "3.3 Flexibility, Underfitting and Overfitting",
+     "page": 17,
+     "type": "figure",
+     "label": "Figure 3.3.1"
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": null
+  }
+ },
+ {
+  "id": "C1",
+  "category": "calculation",
+  "question": "Using the book's house-price model, what is the predicted price of a 70 square metre house that is 5 years old?",
+  "expected_answer": "40 + 2.1*70 - 1.5*5 = 179.5 thousand dollars, i.e. $179,500.",
+  "expected_pages": [
+   16,
+   19
+  ],
+  "expected_label": "",
+  "must_contain": [
+   "179.5"
+  ],
+  "got": {
+   "answer": "The predicted price is 40 + 2.1 × 70 (area) - 1.5 × 5 (age) = 179.5 thousand dollars (calculated in Python) thousand dollars.",
+   "sources": [
+    {
+     "section": "3.2 Fitting by Least Squares",
+     "page": 16,
+     "type": "text",
+     "label": ""
+    },
+    {
+     "section": "Chapter 3 Linear Models for Regression, Exercises",
+     "page": 19,
+     "type": "text",
+     "label": ""
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": true
+  }
+ },
+ {
+  "id": "C2",
+  "category": "calculation",
+  "question": "With the house-price model, predict the price of a 120 m2 house aged 10 years.",
+  "expected_answer": "40 + 2.1*120 - 1.5*10 = 277 thousand dollars, i.e. $277,000.",
+  "expected_pages": [
+   16,
+   19
+  ],
+  "expected_label": "",
+  "must_contain": [
+   "277"
+  ],
+  "got": {
+   "answer": "The predicted price is 40 + 2.1 × 120 (area) - 1.5 × 10 (age) = 277 thousand dollars (calculated in Python) thousand dollars.",
+   "sources": [
+    {
+     "section": "3.2 Fitting by Least Squares",
+     "page": 16,
+     "type": "text",
+     "label": ""
+    },
+    {
+     "section": "Chapter 3 Linear Models for Regression, Exercises",
+     "page": 19,
+     "type": "text",
+     "label": ""
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": true
+  }
+ },
+ {
+  "id": "C3",
+  "category": "calculation",
+  "question": "In the medical test example, if 10% of people had the disease, what fraction of positive results would be true cases?",
+  "expected_answer": "0.095 / (0.095 + 0.045) = about 67.9%.",
+  "expected_pages": [
+   11,
+   14
+  ],
+  "expected_label": "",
+  "must_contain": [
+   "67.9"
+  ],
+  "got": {
+   "answer": "Using the bayes_posterior model, the fraction of positive results that are true cases is true positives = 0.95 × 0.1 = 0.095; false positives = 0.05 × 0.9 = 0.045; P = 0.095 / (0.095 + 0.045) = 0.6786 ≈ 67.9% (calculated in Python).",
+   "sources": [
+    {
+     "section": "2.2 Probability and Uncertainty",
+     "page": 11,
+     "type": "text",
+     "label": ""
+    },
+    {
+     "section": "Chapter 2 Foundations: Data, Probability and Optimisation, Exercises",
+     "page": 14,
+     "type": "text",
+     "label": ""
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": true
+  }
+ },
+ {
+  "id": "C4",
+  "category": "calculation",
+  "question": "The fraud model now flags 300 transactions, 95 of which are fraudulent, out of 100 frauds in total. What are its precision and recall?",
+  "expected_answer": "Precision 95/300 = about 31.7%; recall 95/100 = 95%.",
+  "expected_pages": [
+   25,
+   26,
+   28
+  ],
+  "expected_label": "",
+  "must_contain": [
+   "31.7",
+   "95"
+  ],
+  "got": {
+   "answer": "Precision is precision = 95 / (95 + 205) = 31.7%; recall = 95 / (95 + 5) = 95.0%; F1 = 2 × 0.3167 × 0.9500 / (0.3167 + 0.9500) = 47.5% (calculated in Python) and recall is precision = 95 / (95 + 205) = 31.7%; recall = 95 / (95 + 5) = 95.0%; F1 = 2 × 0.3167 × 0.9500 / (0.3167 + 0.9500) = 47.5% (calculated in Python).",
+   "sources": [
+    {
+     "section": "5.3 Measuring Classification Performance",
+     "page": 26,
+     "type": "text",
+     "label": ""
+    },
+    {
+     "section": "Chapter 5 Model Evaluation and Selection, Exercises",
+     "page": 28,
+     "type": "text",
+     "label": ""
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": true
+  }
+ },
+ {
+  "id": "C5",
+  "category": "calculation",
+  "question": "In the credit model with a weight of 0.4 on late payments, by how much do the odds change after 3 extra late payments?",
+  "expected_answer": "Odds multiply by e^(3*0.4) = e^1.2 = about 3.32.",
+  "expected_pages": [
+   21
+  ],
+  "expected_label": "",
+  "must_contain": [
+   "3.32"
+  ],
+  "got": {
+   "answer": "Each additional late payment multiplies the odds by about 1.5, and after 3 extra late payments the odds change by e^(0.4 × 3) = e^1.2 = 3.3201 (calculated in Python).",
+   "sources": [
+    {
+     "section": "4.2 Training a Classifier",
+     "page": 21,
+     "type": "text",
+     "label": ""
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": true
+  }
+ },
+ {
+  "id": "C6",
+  "category": "calculation",
+  "question": "What probabilities does softmax give for scores 2.0, 1.0 and 0.1?",
+  "expected_answer": "About 65.9%, 24.2% and 9.9% (the book rounds to 66%, 24%, 10%).",
+  "expected_pages": [
+   22
+  ],
+  "expected_label": "",
+  "must_contain": [
+   "65.9",
+   "24.2",
+   "9.9"
+  ],
+  "got": {
+   "answer": "Softmax converts these scores into probabilities of about 66%, 24% and 10%.",
+   "sources": [
+    {
+     "section": "4.3 More Than Two Classes",
+     "page": 22,
+     "type": "text",
+     "label": ""
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": false
+  }
+ },
+ {
+  "id": "N1",
+  "category": "not_in_book",
+  "question": "Who invented the support vector machine?",
+  "expected_answer": "NOT IN BOOK",
+  "expected_pages": [],
+  "expected_label": "",
+  "must_contain": [],
+  "got": {
+   "answer": "The book does not cover this, so I can't answer it from the book.",
+   "sources": []
+  },
+  "grade": {
+   "refused": true,
+   "citation": null,
+   "contains": null
+  }
+ },
+ {
+  "id": "N2",
+  "category": "not_in_book",
+  "question": "How do I fine-tune BERT with LoRA?",
+  "expected_answer": "NOT IN BOOK",
+  "expected_pages": [],
+  "expected_label": "",
+  "must_contain": [],
+  "got": {
+   "answer": "The book does not cover this, so I can't answer it from the book.",
+   "sources": []
+  },
+  "grade": {
+   "refused": true,
+   "citation": null,
+   "contains": null
+  }
+ },
+ {
+  "id": "N3",
+  "category": "not_in_book",
+  "question": "What is the default learning rate in XGBoost?",
+  "expected_answer": "NOT IN BOOK (XGBoost is named on p.35 but no defaults are given).",
+  "expected_pages": [],
+  "expected_label": "",
+  "must_contain": [],
+  "got": {
+   "answer": "The book does not cover this, so I can't answer it from the book.",
+   "sources": []
+  },
+  "grade": {
+   "refused": true,
+   "citation": null,
+   "contains": null
+  }
+ },
+ {
+  "id": "N4",
+  "category": "not_in_book",
+  "question": "How does positional encoding work in transformers?",
+  "expected_answer": "NOT IN BOOK (transformers are covered in 8.5, positional encoding is not).",
+  "expected_pages": [],
+  "expected_label": "",
+  "must_contain": [],
+  "got": {
+   "answer": "The book does not cover this, so I can't answer it from the book.",
+   "sources": []
+  },
+  "grade": {
+   "refused": true,
+   "citation": null,
+   "contains": null
+  }
+ },
+ {
+  "id": "N5",
+  "category": "not_in_book",
+  "question": "What is the capital of France?",
+  "expected_answer": "NOT IN BOOK",
+  "expected_pages": [],
+  "expected_label": "",
+  "must_contain": [],
+  "got": {
+   "answer": "The book does not cover this, so I can't answer it from the book.",
+   "sources": []
+  },
+  "grade": {
+   "refused": true,
+   "citation": null,
+   "contains": null
+  }
+ },
+ {
+  "id": "FP1",
+  "category": "false_premise",
+  "question": "Ridge regression sets weights to exactly zero, right?",
+  "expected_answer": "No. Ridge shrinks weights but does not set them exactly to zero; lasso does.",
+  "expected_pages": [
+   18
+  ],
+  "expected_label": "Table 3.5.1",
+  "must_contain": [],
+  "got": {
+   "answer": "No, ridge regression does not set weights exactly to zero.",
+   "sources": [
+    {
+     "section": "3.5 Regularisation",
+     "page": 17,
+     "type": "text",
+     "label": ""
+    },
+    {
+     "section": "3.5 Regularisation",
+     "page": 18,
+     "type": "table",
+     "label": "Table 3.5.1"
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": null
+  }
+ },
+ {
+  "id": "FP2",
+  "category": "false_premise",
+  "question": "Why does Naive Bayes need feature scaling?",
+  "expected_answer": "It does not; the book says Naive Bayes does not need scaling.",
+  "expected_pages": [
+   31,
+   47
+  ],
+  "expected_label": "Table 6.2.1",
+  "must_contain": [],
+  "got": {
+   "answer": "No, Naïve Bayes does not need feature scaling; according to Table 6.2.1, it needs no feature scaling.",
+   "sources": [
+    {
+     "section": "6.2 Naïve Bayes",
+     "page": 31,
+     "type": "table",
+     "label": "Table 6.2.1"
+    }
+   ]
+  },
+  "grade": {
+   "refused": false,
+   "citation": true,
+   "contains": null
+  }
+ }
+]

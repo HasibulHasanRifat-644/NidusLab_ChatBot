@@ -9,4 +9,4 @@ sentence-transformers   # large download (pulls in PyTorch); start it early
 faiss-cpu
 pytest
 httpx
-# LLM client: add the one for your chosen provider (e.g. groq or google-genai)
+openai                  # client for any OpenAI-compatible API (Groq, Gemini)
